@@ -63,10 +63,8 @@ export default function HomePage() {
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-green-600 rounded-lg flex items-center justify-center">
-                <div className="w-4 h-4 bg-white rounded-sm" />
-              </div>
-              <h1 className="text-xl font-bold text-white">Token Portfolio</h1>
+           <img src="/image.png" alt="Logo" className=" w-[28px] lg:h-[28px]"/>
+              <h1 className="text-md lg:font-bold text-white lg:text-[20px]">Token Portfolio</h1>
             </div>
             <WalletConnectButton />
           </div>

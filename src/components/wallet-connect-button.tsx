@@ -23,9 +23,9 @@ export function WalletConnectButton() {
     return (
       <button
         onClick={handleConnect}
-        className="flex items-center gap-2 px-4 py-2 bg-green-600 text-white rounded-md hover:bg-green-700 transition-colors"
+        className="flex items-center gap-2 text-xs whitespace-nowrap px-2 py-1 lg:px-4 lg:py-2 bg-[#a9e851] text-black rounded-full hover:bg-green-700 transition-colors"
       >
-        <Wallet className="w-4 h-4" />
+        <img src="/wallet.png" alt="wallet" />
         Connect Wallet
       </button>
     )
